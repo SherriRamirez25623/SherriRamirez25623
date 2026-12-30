@@ -1,16 +1,37 @@
-## Hi there 👋
+# Good morning, I'm SherriRamirez25623
 
-<!--
-**SherriRamirez25623/SherriRamirez25623** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Mandarin, Danish & a bit of Lithuanian
 
-Here are some ideas to get you started:
+> Good morning! Currently learning SQL • Build engineer • C# • thrifting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- ⚡ Big on sketching
+- 📍 Based in United Kingdom
+- 💬 Ask me about databases
+
+### Interests
+
+- developer tooling
+- Python
+- Linux
+
+### These days
+
+- 🔨 Building a notes app
+- 📚 Learning Java and Bash
+- 📍 Around United Kingdom
+
+### Languages
+
+- Native Japanese, learning Turkish
+
+### Tech I use
+
+- `C & Linux`
+- `TypeScript, React & Node.js`
+- `Python & Flask`
+- `Swift`
+- `Go`
+- `Ruby`
+- `Rust`
